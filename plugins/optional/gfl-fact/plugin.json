@@ -1,0 +1,8 @@
+{
+  "name": "gfl-fact",
+  "displayName": "格里芬自由活动 Fact (GFL Fact)",
+  "version": "1.0.0",
+  "description": "多智能体自主自由活动系统（Fact）：点名若干人形由独立 gfl-fact-actor 子代理结合真实信箱、位置、物品与关系自主行动，每轮结束后暂停供指挥官决策，结束自动沉淀记忆与关系。",
+  "author": "local",
+  "disabled": true
+}

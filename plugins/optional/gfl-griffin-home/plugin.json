@@ -1,0 +1,8 @@
+{
+  "name": "gfl-griffin-home",
+  "displayName": "格里芬家园系统 (Griffin Home)",
+  "version": "1.0.0",
+  "description": "格里芬人形家园、L1-L3 三级门禁、.objct 物理物品与容器、串门留痕、公共公告板/咖啡厅及 5 GB 容量双端预警（纯标准库 Python，零显存开销）。",
+  "author": "local",
+  "disabled": false
+}

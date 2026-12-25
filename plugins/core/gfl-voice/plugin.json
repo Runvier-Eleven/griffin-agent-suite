@@ -1,0 +1,13 @@
+{
+  "name": "gfl-voice",
+  "displayName": "少女前线角色播报核心 (GFL Voice)",
+  "version": "2.0.0",
+  "description": "零显存、零 MCP 的核心角色播报插件：提供工作模式隔离播报（gfl-persona-responder）、Chat 模式扮演基础与配置技能；可按需搭配 gfl-griffin-home / gfl-kb / gfl-griffin-economy / gfl-gchat / gfl-fact / gfl-griffin-integrity 模块。",
+  "author": "local",
+  "disabled": false,
+  "suggestedPrompts": [
+    "切换角色播报为 HK416",
+    "查看当前角色播报设置与已启用的 GFL 模块",
+    "把角色播报语气浓度调为浓厚"
+  ]
+}

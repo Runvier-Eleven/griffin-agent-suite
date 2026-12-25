@@ -1,0 +1,8 @@
+{
+  "name": "gfl-griffin-integrity",
+  "displayName": "格里芬全资产唯一化与违建监控 (Griffin Integrity)",
+  "version": "1.0.0",
+  "description": "格里芬本地全资产唯一化（.deed 空间地契、.objct 唯一身份证与流转链、记忆/文档非侵入双签）及按需单实例违建隔离监控进程（7天隔离缓冲）。",
+  "author": "local",
+  "disabled": true
+}

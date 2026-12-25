@@ -1,0 +1,8 @@
+{
+  "name": "gfl-griffin-economy",
+  "displayName": "格里芬采购币经济系统 (Griffin Economy)",
+  "version": "1.0.0",
+  "description": "格里芬 UTXO .mny 采购币、Ed25519 非对称双签防伪账本、钱包管理、点对点转账、后勤商店与国库铸币（纯标准库 Python）。",
+  "author": "local",
+  "disabled": true
+}

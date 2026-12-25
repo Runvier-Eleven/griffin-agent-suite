@@ -1,0 +1,8 @@
+{
+  "name": "gfl-gchat",
+  "displayName": "格里芬多人群聊剧场 (GFL Gchat)",
+  "version": "1.0.0",
+  "description": "多人形场控轮次制群聊剧场：在指定地点创建共享 GchatYYYYMMDD-NN.md 窗口，派发 N 个独立 gfl-gchat-actor 子代理接力对话，散场自动沉淀记忆与关系。",
+  "author": "local",
+  "disabled": true
+}

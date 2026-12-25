@@ -1,0 +1,8 @@
+{
+  "name": "gfl-kb",
+  "displayName": "少女前线显存剧情知识库 (GFL KB)",
+  "version": "1.0.0",
+  "description": "《少女前线》剧情/记忆/台词/世界书 V2 检索 MCP（支持零显存 FTS5 与 RTX GPU FP16 向量+重排热切换）。",
+  "author": "local",
+  "disabled": true
+}

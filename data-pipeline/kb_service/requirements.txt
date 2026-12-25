@@ -1,0 +1,17 @@
+# GFL 知识库服务可选运行依赖
+# 说明：build_kb_chunks.py / db.py / ingest.py --fts-only / mcp_server.py / test_kb.py
+# 仅依赖 Python 3 标准库，无需安装以下任何包即可完整运行 FTS5 模式。
+
+# HTTP REST API（api_server.py）
+fastapi>=0.110
+uvicorn>=0.27
+
+# 可选向量索引（--with-embeddings）
+sqlite-vec>=0.1.6
+
+# 可选本地 Embedding 通道（EMBED_PROVIDER=local）
+sentence-transformers>=2.7
+torch>=2.1
+
+# 可选：使用 OpenAI 兼容 API 时若想用官方 SDK 而非内置 urllib 客户端
+# openai>=1.30

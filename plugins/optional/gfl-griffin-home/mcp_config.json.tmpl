@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "gfl-griffin-home": {
+      "command": "{{PYTHON_BIN}}",
+      "args": ["{{AGY_CONFIG_DIR}}/plugins/gfl-griffin-home/scripts/home_mcp_entry.py"],
+      "env": {
+        "GFL_VOICE_STATE": "{{AGY_CONFIG_DIR}}/plugins/gfl-voice/state.json",
+        "GFL_CONFIG_DIR": "{{AGY_CONFIG_DIR}}",
+        "GFL_CORE_DIR": "{{AGY_CONFIG_DIR}}/gfl_core",
+        "GFL_GRIFFIN_ROOT": "{{GRIFFIN_ROOT}}"
+      }
+    }
+  }
+}

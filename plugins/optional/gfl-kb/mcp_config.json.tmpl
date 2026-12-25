@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "gfl-kb": {
+      "command": "{{KB_PYTHON_BIN}}",
+      "args": ["{{AGY_CONFIG_DIR}}/plugins/gfl-kb/scripts/kb_mcp_entry.py"],
+      "env": {
+        "GFL_VOICE_STATE": "{{AGY_CONFIG_DIR}}/plugins/gfl-voice/state.json",
+        "GFL_CONFIG_DIR": "{{AGY_CONFIG_DIR}}",
+        "GFL_CORE_DIR": "{{AGY_CONFIG_DIR}}/gfl_core",
+        "GFL_KB_SERVICE_DIR": "{{RP_ROOT}}/assets/knowledge_base/kb_service",
+        "KB_DB_GFL1": "{{RP_ROOT}}/assets/knowledge_base/gfl1_kb.db",
+        "KB_DB_GFL2": "{{RP_ROOT}}/assets/knowledge_base/gfl2_kb.db",
+        "KB_ASSETS_ROOT": "{{RP_ROOT}}/assets",
+        "HF_HOME": "{{RP_ROOT}}/.cache/huggingface"
+      }
+    }
+  }
+}

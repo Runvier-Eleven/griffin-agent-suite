@@ -1,0 +1,37 @@
+# Secrets & Keys
+.griffin_keys/
+keys.json
+*.pem
+*.key
+*.env
+.env*
+
+# Personal Runtime State
+state.json
+plugins/core/gfl-voice/state.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv*
+venv/
+*.egg-info/
+dist/
+build/
+
+# Databases & Large Caches
+*.db
+*.sqlite
+*.sqlite3
+.cache/
+
+# Logs & Runtime Ledgers
+*.log
+*.jsonl
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+{
+  "name": "gfl-griffin-facilities",
+  "displayName": "格里芬设施系统与算力分层 (Griffin Facilities)",
+  "version": "1.0.0",
+  "description": "格里芬 .bud 唯一签名设施系统（基础设施：双向后勤商店/自动化工厂；个性化设施：人形意志运营子代理）与三层算力分层（Tier 0 确定性引擎 / Tier 1 低级模型文书 / Tier 2 Gemini 心智）。",
+  "author": "local",
+  "disabled": true
+}

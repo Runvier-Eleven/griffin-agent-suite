@@ -1,0 +1,10 @@
+{
+  "name": "@local/dsh-gfl-voice",
+  "version": "1.0.0",
+  "description": "Lightweight zero-dependency Cordis plugin for DeepSeek Harness (dsh) exposing {{sessionId}} to systemPrompt for gfl-voice per-session chat_mode and memory isolation.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  }
+}

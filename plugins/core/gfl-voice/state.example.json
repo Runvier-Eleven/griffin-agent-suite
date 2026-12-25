@@ -1,0 +1,42 @@
+{
+  "active_character": "DEMO-01",
+  "intensity": "medium",
+  "chat_mode": false,
+  "session_chat_modes": {},
+  "gchat_subagent_model": "Gemini Neon (Low)",
+  "active_gchats": {},
+  "fact_subagent_model": "Gemini Neon (Low)",
+  "fact_default_rounds": 3,
+  "fact_max_rounds": 8,
+  "active_facts": {},
+  "watchdog_action": "quarantine",
+  "watchdog_quarantine_days": 7,
+  "watchdog_idle_seconds": 600,
+  "task_subagent_model": "inherit",
+  "subagent_model": "Gemini Neon (Low)",
+  "model_tiers": {
+    "mind_chat": "inherit",
+    "mind_subagent": "Gemini Neon (Low)",
+    "low_tier_subagent": "flash_lite",
+    "low_tier_api": {
+      "enabled": false,
+      "provider": "openai_compatible",
+      "cli_path": "",
+      "model": "",
+      "base_url": "",
+      "api_key_env": "GFL_LOW_TIER_API_KEY",
+      "timeout_sec": 25
+    }
+  },
+  "gpu_kb_mode": false,
+  "griffin_root": "{{GRIFFIN_ROOT}}",
+  "griffin_max_gb": 5,
+  "skip_trivial": false,
+  "muted": false,
+  "anti_repetition": true,
+  "context_isolation": true,
+  "assets_root": "{{RP_ROOT}}/assets",
+  "quotes_dir": "{{RP_ROOT}}/assets/quotes",
+  "memory_dir": "{{RP_ROOT}}/mem",
+  "card_index": {}
+}
